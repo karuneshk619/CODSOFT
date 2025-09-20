@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Karunesh's Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: linear-gradient(120deg, #f0f4f8, #d9e4f5);
+      color: #333;
+    }
+
+    header {
+      background-color: #3366cc;
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+    }
+
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .profile-img {
+      display: block;
+      margin: 0 auto 15px;
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #3366cc;
+      margin-bottom: 15px;
+    }
+
+    .skills, .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .skill, .project {
+      background-color: #e0e0e0;
+      padding: 12px 18px;
+      border-radius: 8px;
+      min-width: 140px;
+      text-align: center;
+      transition: background-color 0.3s ease;
+    }
+
+    .skill:hover, .project:hover {
+      background-color: #cfdff0;
+      cursor: default;
+    }
+
+    .resume, .contact {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .resume a {
+      text-decoration: none;
+      color: white;
+      background-color: #28a745;
+      padding: 10px 20px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .resume a:hover {
+      background-color: #218838;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Karunesh Kumar</h1>
+    <p>Frontend Developer</p>
+  </header>
+
+  <section>
+    <img class="profile-img" src="https://www.w3schools.com/howto/img_avatar.png" alt="Default Profile Picture">
+    <h2>About Me</h2>
+    <p style="text-align:center;">Hello! I'm Karunesh, a frontend web developer who enjoys creating clean, functional, and beautiful websites using HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Bootstrap</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">Landing Page</div>
+      <div class="project">Calculator</div>
+      <div class="project">Portfolio Website</div>
+    </div>
+  </section>
+
+  <section class="resume">
+    <h2>Resume</h2>
+    <a href="Karunesh_Resume.pdf" download>Download Resume</a>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: Karunesh@example.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Karunesh Kumar. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
